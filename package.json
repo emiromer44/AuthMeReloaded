@@ -38,12 +38,12 @@
   "license": "CC-BY-NC-SA-4.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/emiromer44/AuthmeReloaded.git"
+    "url": "git+https://github.com/emiromer44/AuthMeReloaded.git"
   },
   "bugs": {
-    "url": "https://github.com/emiromer44/AuthmeReloaded/issues"
+    "url": "https://github.com/emiromer44/AuthMeReloaded/issues"
   },
-  "homepage": "https://github.com/emiromer44/AuthmeReloaded#readme",
+  "homepage": "https://github.com/emiromer44/AuthMeReloaded#readme",
   "engines": {
     "node": ">=18.0.0"
   },
