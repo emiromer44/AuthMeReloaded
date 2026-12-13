@@ -1,0 +1,54 @@
+{
+  "name": "authmereloaded",
+  "version": "1.0.0",
+  "description": "Node.js implementation of all 31 AuthMeReloaded password hashing and verification methods with exact database output compatibility.",
+  "main": "./src/index.js",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/authme.test.js test/esm.test.mjs"
+  },
+  "keywords": [
+    "authme",
+    "authmereloaded",
+    "minecraft",
+    "password",
+    "hash",
+    "hashing",
+    "encryption",
+    "sha256",
+    "bcrypt",
+    "argon2",
+    "pbkdf2",
+    "whirlpool"
+  ],
+  "author": "Emir Ömer <iemirrekt@gmail.com> (https://github.com/iEmirRekt)",
+  "license": "CC-BY-NC-SA-4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emiromer44/AuthmeReloaded.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emiromer44/AuthmeReloaded/issues"
+  },
+  "homepage": "https://github.com/emiromer44/AuthmeReloaded#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.5.0",
+    "bcryptjs": "^3.0.3"
+  }
+}
